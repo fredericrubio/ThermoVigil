@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Flocon -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M48,25 L48,83
+            M48,25 L40,33 M48,25 L56,33
+            M48,83 L40,75 M48,83 L56,75
+            M23,39 L73,69
+            M23,39 L35,40 M23,39 L27,50
+            M73,69 L61,68 M73,69 L69,58
+            M23,69 L73,39
+            M23,69 L27,58 M23,69 L35,68
+            M73,39 L69,50 M73,39 L61,40" />
+
+    <!-- Thermomètre -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M81,36
+            C78,36 76,38 76,41
+            L76,69
+            A10,10 0 1,0 86,69
+            L86,41
+            C86,38 84,36 81,36 Z" />
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="
+            M79,48
+            L83,48
+            L83,72
+            A5,5 0 1,1 79,72 Z" />
+</vector>
